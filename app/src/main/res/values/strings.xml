@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PZ6-pr-25.107k-tsikh</string>
+    <string name="screen_title">Практическая работа №6</string>
+    <string name="screen_subtitle">Уроки 6–10: State, Checkbox, TextField, Recomposition, remember</string>
+    <string name="lesson_state">Урок 6. State — счётчик кликов</string>
+    <string name="lesson_widgets">Урок 7. Checkbox и TextField</string>
+    <string name="lesson_recomposition">Урок 8. Recomposition</string>
+    <string name="lesson_remember">Урок 9. remember(key)</string>
+    <string name="lesson_remember_state">Урок 10. remember + mutableStateOf</string>
+</resources>
